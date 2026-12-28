@@ -11,7 +11,7 @@ skipped   60 files (18.7 GiB)
   updraft                      18.7 GiB
 ```
 
-Built by [turbopress](https://turbopress.de) for our WordPress migration
+Built by [turbopress](https://turbopress.io) for our WordPress migration
 service, where customers upload multi-gigabyte `.wpress` files. The extractor
 we used before read archives in 512-byte chunks and needed about 40 minutes
 for the archive above; `wpress` copies in 4 MiB blocks and runs at disk speed.
